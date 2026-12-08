@@ -1,0 +1,15 @@
+# numpy must stay below 2 for the matplotlib<3.8 pin below.
+numpy<2
+pandas<3
+openpyxl
+scipy
+statsmodels
+scikit-learn
+seaborn
+tqdm
+stepmix
+# tikzplotlib (writes the .tex figure files) is incompatible with matplotlib 3.8 and later.
+matplotlib<3.8
+tikzplotlib==0.10.1
+# tikzplotlib 0.10.1 needs an attribute removed in webcolors 1.14.
+webcolors<1.14

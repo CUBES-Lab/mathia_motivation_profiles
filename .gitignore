@@ -1,0 +1,32 @@
+# Data and outputs: never commit. Only the empty placeholder files are tracked.
+/data/raw/*
+!/data/raw/.gitkeep
+/data/restricted/*
+!/data/restricted/.gitkeep
+/data/processed/*
+!/data/processed/.gitkeep
+/results/*
+!/results/.gitkeep
+
+# Extra guard against data files committed anywhere else in the tree
+*.csv
+*.xlsx
+*.xls
+*.zip
+*.txt.zip
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# OS
+.DS_Store
+Thumbs.db
